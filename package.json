@@ -1,0 +1,13 @@
+{
+  "name": "broadcast-saas",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix web run build && npm --prefix functions run build",
+    "lint": "npm --prefix web run lint && npm --prefix functions run lint",
+    "emulators": "firebase emulators:start",
+    "deploy": "firebase deploy"
+  },
+  "devDependencies": {
+    "firebase-tools": "^14.0.0"
+  }
+}
